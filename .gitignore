@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Experimental data
+experiments/gazette-poc/data/raw/*
+experiments/gazette-poc/data/extracted/*
+experiments/gazette-poc/data/metadata/*
+
+# Node.js and Next.js
+node_modules/
+.next/
+out/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Operating systems
+.DS_Store
+Thumbs.db

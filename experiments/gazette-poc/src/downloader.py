@@ -1,29 +1,47 @@
+
 import httpx
 import pymupdf
 import hashlib
+import json
 
 from pathlib import Path
 
 
 BASE_URL = "https://documents.gov.lk"
 
-FILE_PATH = (
-    "/gazette-content/"
-    "I-I (E) 13.11.2026 press_1794986644.pdf"
-)
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
-OUTPUT_DIR = (
-    Path(__file__).resolve().parent.parent
-    / "data"
-    / "raw"
-)
+DISCOVERY_FILE = DATA_DIR / "metadata" / "discovery_results.json"
+
+OUTPUT_DIR = DATA_DIR / "raw"
 
 
-def main():
+def load_documents():
+
+    with DISCOVERY_FILE.open("r", encoding="utf-8") as file:
+        return json.load(file)
+
+
+def filter_documents(documents):
+
+    return [
+        document
+        for document in documents
+        if document["part"] == 1
+        and document["section_id"] == 2
+    ]
+
+
+def download_document(document):
+
+    print("\nDownloading Gazette...")
+    print("Date:", document["publication_date"])
+    print("Section:", document["section"])
+    print("Language:", document["language"])
 
     response = httpx.get(
         f"{BASE_URL}/api/content-file-proxy",
-        params={"file": FILE_PATH},
+        params={"file": document["file_path"]},
         timeout=60.0,
         follow_redirects=True
     )
@@ -43,15 +61,13 @@ def main():
     with pymupdf.open(
         stream=content,
         filetype="pdf"
-    ) as document:
+    ) as pdf:
 
-        print("Page Count:", document.page_count)
+        print("Page Count:", pdf.page_count)
 
     file_hash = hashlib.sha256(content).hexdigest()
 
     print("SHA-256:", file_hash)
-
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     output_file = OUTPUT_DIR / f"{file_hash}.pdf"
 
@@ -60,6 +76,26 @@ def main():
     else:
         output_file.write_bytes(content)
         print("PDF saved:", output_file)
+
+
+def main():
+
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    documents = load_documents()
+
+    selected_documents = filter_documents(documents)
+
+    print("Total discovered documents:", len(documents))
+    print("Selected documents:", len(selected_documents))
+
+    for document in selected_documents:
+
+        try:
+            download_document(document)
+
+        except Exception as error:
+            print("Download failed:", error)
 
 
 if __name__ == "__main__":

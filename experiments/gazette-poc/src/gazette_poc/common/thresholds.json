@@ -1,0 +1,38 @@
+{
+  "extraction/quality_checker": {
+    "MIN_CHARACTERS": 50,
+    "SUSPECT_RATIO": 0.002,
+    "OCR_THRESHOLD": 0.01
+  },
+  "layout/inspection": {
+    "RENDER_SCALE": 1.5
+  },
+  "layout/spatial_aligner": {
+    "ORIGIN_TOLERANCE": 0.01
+  },
+  "layout/line_fragmenter": {
+    "MIN_BASELINE_TOLERANCE": 0.5,
+    "BASELINE_FONT_RATIO": 0.12,
+    "MIN_HORIZONTAL_GAP": 6.0,
+    "HORIZONTAL_GAP_FONT_RATIO": 1.25,
+    "BACKWARD_MOVEMENT_FONT_RATIO": 1.5,
+    "MAX_CROSSING_BLOCK_RATIO": 0.2,
+    "MIN_COLUMN_BLOCKS": 4
+  },
+  "layout/line_reconstructor": {
+    "MIN_BASELINE_TOLERANCE": 0.75,
+    "BASELINE_FONT_RATIO": 0.2,
+    "MIN_MERGE_GAP": 2.0,
+    "MERGE_GAP_FONT_RATIO": 0.75,
+    "MAX_OVERLAP_FONT_RATIO": 0.2,
+    "MIN_SPACE_THRESHOLD": 0.8,
+    "SPACE_FONT_RATIO": 0.2,
+    "GUTTER_TOLERANCE": 0.5
+  },
+  "benchmarking/sample_selector": {
+    "RENDER_DPI": 450
+  },
+  "benchmarking/accuracy_benchmark": {
+    "TARGET_CER": 0.02
+  }
+}

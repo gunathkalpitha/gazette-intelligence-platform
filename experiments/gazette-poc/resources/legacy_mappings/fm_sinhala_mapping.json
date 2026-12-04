@@ -1,0 +1,276 @@
+{
+  "encoding_family": "FM_SINHALA",
+  "mapping_version": "1.0",
+  "validation_status": "PROVISIONAL",
+  "supported_fonts": [
+    "FMAbabldBold",
+    "FMAbhayax"
+  ],
+  "character_mappings": {
+    "w": "අ",
+    "b": "ඉ",
+    "W": "උ",
+    "t": "එ",
+    "T": "ඔ",
+    "l": "ක",
+    "L": "ඛ",
+    ".": "ග",
+    ">": "ඝ",
+    "p": "ච",
+    "P": "ඡ",
+    "c": "ජ",
+    "C": "ඣ",
+    "g": "ට",
+    "G": "ඨ",
+    "v": "ඩ",
+    "V": "ඪ",
+    "K": "ණ",
+    ";": "ත",
+    ":": "ථ",
+    "o": "ද",
+    "O": "ධ",
+    "k": "න",
+    "m": "ප",
+    "M": "ඵ",
+    "n": "බ",
+    "N": "භ",
+    "u": "ම",
+    "h": "ය",
+    "r": "ර",
+    ",": "ල",
+    "j": "ව",
+    "Y": "ශ",
+    "I": "ෂ",
+    "i": "ස",
+    "y": "හ",
+    "<": "ළ",
+    "*": "ෆ",
+    "d": "ා",
+    "e": "ැ",
+    "E": "ෑ",
+    "s": "ි",
+    "S": "ී",
+    "q": "ු",
+    "Q": "ූ",
+    "D": "ෘ",
+    "a": "්",
+    "x": "ං",
+    "#": "ඃ"
+  },
+  "compound_mappings": {
+    "È": "දි",
+    "ù": "වී",
+    "Ü": "ට්",
+    "%": "්‍ර"
+  },
+  "prebase_vowels": {
+    "f": "ෙ",
+    "ff": "ෛ"
+  },
+  "vowel_compositions": [
+    {
+      "prefix": "f",
+      "suffix": "d",
+      "unicode": "ො"
+    },
+    {
+      "prefix": "f",
+      "suffix": "a",
+      "unicode": "ේ"
+    },
+    {
+      "prefix": "f",
+      "suffix": "da",
+      "unicode": "ෝ"
+    },
+    {
+      "prefix": "ff",
+      "suffix": "",
+      "unicode": "ෛ"
+    },
+    {
+      "prefix": "f",
+      "suffix": "",
+      "unicode": "ෙ"
+    }
+  ],
+  "punctuation_mappings": {
+    "'": ".",
+    "^": "(",
+    "&": ")",
+    "-": "-"
+  },
+  "preserved_characters": [
+    "\t",
+    "\n",
+    "\r",
+    " ",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "reference_examples": [
+    {
+      "legacy": "ie'",
+      "expected": "සැ."
+    },
+    {
+      "legacy": "hq'",
+      "expected": "යු."
+    },
+    {
+      "legacy": "jeks",
+      "expected": "වැනි"
+    },
+    {
+      "legacy": "Èk",
+      "expected": "දින"
+    },
+    {
+      "legacy": "m<",
+      "expected": "පළ"
+    },
+    {
+      "legacy": "jQ",
+      "expected": "වූ"
+    },
+    {
+      "legacy": ".eiÜ",
+      "expected": "ගැසට්"
+    },
+    {
+      "legacy": "m;%fha",
+      "expected": "පත්‍රයේ"
+    },
+    {
+      "legacy": "yd",
+      "expected": "හා"
+    },
+    {
+      "legacy": "^w&",
+      "expected": "(අ)"
+    },
+    {
+      "legacy": "fldgia",
+      "expected": "කොටස්"
+    },
+    {
+      "legacy": "fkdùh'",
+      "expected": "නොවීය."
+    },
+    {
+      "legacy": "2026'11'13",
+      "expected": "2026.11.13"
+    }
+  ],
+  "font_resources": [
+    {
+      "document_id": "b887a161b13c9f46bd13a4e36c4ba8af8ba0fd07491e3b8b5c5939c9c472d6b8",
+      "font_name": "FFMXPT+FMAbabldBold",
+      "normalized_name": "FMAbabldBold",
+      "xref": 240,
+      "sha256": "b9603d5ca00d373711c64a20a300cf931c34b2599981d602a276187d1a29c1f3",
+      "glyph_count": 238
+    },
+    {
+      "document_id": "b887a161b13c9f46bd13a4e36c4ba8af8ba0fd07491e3b8b5c5939c9c472d6b8",
+      "font_name": "DCILNX+FMAbhayax",
+      "normalized_name": "FMAbhayax",
+      "xref": 242,
+      "sha256": "d80503f46f2821326728b46f279a12ed0671a1a5c95dc9febf83b9535593150a",
+      "glyph_count": 238
+    }
+  ],
+  "font_encoding_comparisons": [
+    {
+      "font_a": "FFMXPT+FMAbabldBold",
+      "font_b": "DCILNX+FMAbhayax",
+      "font_a_xref": 240,
+      "font_b_xref": 242,
+      "common_characters": 241,
+      "matching_characters": 241,
+      "mismatching_characters": 0,
+      "matching_ratio": 100.0,
+      "only_in_font_a": [],
+      "only_in_font_b": [],
+      "mismatches": [],
+      "document_id": "b887a161b13c9f46bd13a4e36c4ba8af8ba0fd07491e3b8b5c5939c9c472d6b8"
+    }
+  ],
+  "observed_character_coverage": {
+    "FMAbabldBold": {
+      "observed_characters": 7,
+      "covered_characters": 7,
+      "unsupported_characters": 0,
+      "coverage_rate": 100.0,
+      "covered": [
+        " ",
+        "'",
+        "-",
+        "e",
+        "h",
+        "i",
+        "q"
+      ],
+      "unsupported": []
+    },
+    "FMAbhayax": {
+      "observed_characters": 32,
+      "covered_characters": 32,
+      "unsupported_characters": 0,
+      "coverage_rate": 100.0,
+      "covered": [
+        " ",
+        "%",
+        "&",
+        "'",
+        ".",
+        "0",
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        ";",
+        "<",
+        "Q",
+        "^",
+        "a",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "s",
+        "w",
+        "y",
+        "È",
+        "Ü",
+        "ù"
+      ],
+      "unsupported": []
+    }
+  },
+  "summary": {
+    "inspection_reports": 1,
+    "font_resources": 2,
+    "character_mappings": 49,
+    "compound_mappings": 4,
+    "prebase_vowels": 2,
+    "vowel_composition_rules": 5,
+    "punctuation_mappings": 4,
+    "reference_examples": 13
+  }
+}

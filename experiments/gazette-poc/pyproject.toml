@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gazette-poc"
+version = "0.1.0"
+description = "Traceable Gazette PDF extraction and Sinhala reconstruction POC"
+requires-python = ">=3.12"
+dependencies = ["httpx", "beautifulsoup4", "pymupdf", "pydantic>=2", "fonttools"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+mapping = ["uharfbuzz"]
+
+[project.scripts]
+gazette-poc = "gazette_poc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["gazette_poc*"]
+
+[tool.setuptools.package-data]
+"gazette_poc.common" = ["thresholds.json"]
+
+[tool.setuptools.data-files]
+"share/gazette-poc/resources/sequence_mappings" = ["resources/sequence_mappings/*.json"]
+"share/gazette-poc/resources/legacy_mappings" = ["resources/legacy_mappings/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["integration: requires the local sample PDF and licensed reference fonts"]

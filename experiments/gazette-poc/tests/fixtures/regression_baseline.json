@@ -1,0 +1,141 @@
+{
+  "document_id": "b887a161b13c9f46bd13a4e36c4ba8af8ba0fd07491e3b8b5c5939c9c472d6b8",
+  "provenance": "Original POC rerun in data/diagnostics/refactor_baseline before module extraction",
+  "layout_page_fields": [
+    "page_number",
+    "width",
+    "height",
+    "rotation",
+    "layout",
+    "reading_order",
+    "line_count",
+    "paragraph_count",
+    "paragraph_summary",
+    "header_diagnostics",
+    "full_text",
+    "body_text",
+    "non_body_text",
+    "lines",
+    "paragraphs",
+    "review_required",
+    "review_reasons"
+  ],
+  "layout_page_hashes": [
+    "4394cbc8d6dc40e81f8955e837c566090ae7bbb5edd924c7ab012ba860dc90b9",
+    "d68b92885acc68f83d978d784a57d80f120558d92939704c6f73330192242929"
+  ],
+  "unicode_page_hashes": [
+    "7675131550c1d1868e1ce232e0070e33383bc8bce81032144185b824e3113357",
+    "f8404a96be59685db480147f1f4952d4cb42217d4348e5532329a8351aaeebf1"
+  ],
+  "unified_page_hashes": [
+    "6ca435bbc19ea23ef8e10283e923c0334260f7f7ea41a7ed4272f5578a7a4816",
+    "fe6f25c5ca86b16553e23d836c18f5fc222baa7252b732922e2626816ab88827"
+  ],
+  "validation_hash": "1c39dd3363aad59ffa4ca78f7a1f59d69cae998b35772dd01fc4255c42b79779",
+  "alignment_summary": {
+    "total_spans": 106,
+    "total_corrections": 1291,
+    "matched_corrections": 1291,
+    "total_trace_entries": 12593,
+    "spatial_units": 8682,
+    "corrected_units": 1291,
+    "preserved_units": 7391,
+    "covered_trace_entries": 12593,
+    "missing_trace_entries": 0,
+    "duplicated_trace_entries": 0,
+    "unexpected_trace_entries": 0,
+    "raw_text_matching_spans": 106,
+    "enhanced_text_matching_spans": 106,
+    "aligned_spans": 106,
+    "failed_spans": 0,
+    "unmatched_corrections": 0,
+    "ambiguous_corrections": 0,
+    "overlapping_corrections": 0,
+    "correction_alignment_rate": 100.0,
+    "span_alignment_rate": 100.0,
+    "enhanced_text_consistency_rate": 100.0,
+    "source_coverage_rate": 100.0
+  },
+  "line_summary": {
+    "input_fragments": 250,
+    "baseline_clusters": 148,
+    "successful_merges": 65,
+    "rejected_same_source_span": 10,
+    "rejected_large_horizontal_gap": 4,
+    "reconstructed_lines": 185,
+    "merged_lines": 25,
+    "single_fragment_lines": 160,
+    "mixed_font_lines": 8,
+    "whitespace_only_lines": 2,
+    "inserted_spaces": 0,
+    "fragment_expected": 250,
+    "fragment_actual": 250,
+    "fragment_covered": 250,
+    "fragment_missing": 0,
+    "fragment_unexpected": 0,
+    "fragment_duplicated": 0,
+    "unit_expected": 8682,
+    "unit_actual": 8682,
+    "unit_covered": 8682,
+    "unit_missing": 0,
+    "unit_unexpected": 0,
+    "unit_duplicated": 0,
+    "trace_expected": 12593,
+    "trace_actual": 12593,
+    "trace_covered": 12593,
+    "trace_missing": 0,
+    "trace_unexpected": 0,
+    "trace_duplicated": 0,
+    "modified_source_fragments": 0,
+    "invalid_text_lines": 0,
+    "mixed_column_lines": 0,
+    "validated_pages": 2,
+    "failed_pages": 0,
+    "rejected_column_boundary": 22,
+    "rejected_excessive_overlap": 1,
+    "rejected_baseline_mismatch": 0,
+    "rejected_contained_fragment": 0,
+    "rejected_unsupported_direction": 0,
+    "fragment_coverage_rate": 100.0,
+    "unit_coverage_rate": 100.0,
+    "trace_coverage_rate": 100.0,
+    "line_count_consistent": true
+  },
+  "layout_summary": {
+    "document_page_count": 42,
+    "processed_pages": 2,
+    "total_lines": 185,
+    "total_paragraphs": 130,
+    "review_required_pages": 2,
+    "body_characters": 8918,
+    "full_text_characters": 11850
+  },
+  "original_runs": [
+    {
+      "stage": "text_enhancer_v3",
+      "exit_code": 0,
+      "seconds": 1.2537657001521438
+    },
+    {
+      "stage": "unified_text_enhancer",
+      "exit_code": 0,
+      "seconds": 0.26509310002438724
+    },
+    {
+      "stage": "layout_reconstructor",
+      "exit_code": 0,
+      "seconds": 7.120179099962115
+    },
+    {
+      "stage": "layout_validator",
+      "exit_code": 0,
+      "seconds": 0.3421018999069929
+    },
+    {
+      "stage": "text_accuracy_benchmark",
+      "exit_code": 0,
+      "seconds": 0.1331932998728007
+    }
+  ]
+}

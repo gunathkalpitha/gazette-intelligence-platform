@@ -1,6 +1,5 @@
 httpx
 beautifulsoup4
 pymupdf
-pydantic
-python-dotenv
-pytest
+pydantic>=2
+fonttools
